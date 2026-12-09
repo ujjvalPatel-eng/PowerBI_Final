@@ -62,7 +62,8 @@ This project provides practical experience in using Microsoft Power BI to prepar
 
 ## Author
 
-Ujjval Patel
+**Ujjval Patel**  
+Aspiring Data Analyst
 
 ## License
 
